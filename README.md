@@ -1,3 +1,11 @@
+# Personal fork of the Ergomech Sofle Hybrid Rev 6.1 Firmware
+- Updated build config to enable ZMK Studio support
+
+---
+
+<details>
+  <summary>Original README</summary>
+  
 [![Build Status](../../actions/workflows/build.yml/badge.svg)](../../actions)
 [![Download Firmware](https://img.shields.io/badge/Download-Firmware-blue?logo=github)](../../releases/latest)
 
@@ -88,3 +96,4 @@ to confirm the structure of the keymap. Take a look at the [default keymap](conf
 
 The Ergomech Sofle Hybrid has a 5 way switch on the right side keyboard. The location of the key presses on the 5 way switch are on the last line of the `bindings` section of each layer.
 As long as the correct number of entries exist on that row, the 5 way switch will work. 
+</details>
